@@ -33,8 +33,10 @@ docs: update commit rules
 ## File Rules
 
 - 형식: `.md` (Markdown)
-- 이름: **kebab-case** (한글/영어 모두 가능)
-  - 예: `코드-리뷰.md`, `code-review.md`, `버그-수정-도우미.md`
+- 이름: **`YYYYMMDD-이름.md`** (날짜 접두사 + kebab-case)
+  - 날짜: 생성일 기준 8자리 (예: `20260115`)
+  - 이름: 한글/영어 모두 가능, kebab-case
+  - 예: `20260115-코드-리뷰.md`, `20260115-trouble-shooting.md`
 - 띄어쓰기 불가 (하이픈 `-` 사용)
 - 위치: 해당 카테고리 폴더에 저장
 
